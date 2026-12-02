@@ -1,0 +1,14 @@
+{
+  "name": "Firmo",
+  "short_name": "Firmo",
+  "description": "Orçamento, OS, recibo, vendas, fiado e estoque do seu negócio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#0f3d3a",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

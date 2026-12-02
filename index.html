@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Firmo</title>
+  <meta name="description" content="Orçamento, OS, recibo, vendas, fiado e estoque do seu negócio. Paga uma vez, os dados ficam no seu Google.">
+  <meta name="theme-color" content="#0f3d3a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icone.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="faixa-demo" class="faixa-demo" hidden>
+    Demonstração: os dados são de exemplo e ficam só neste aparelho.
+    <button type="button" data-acao="sair-demo">Usar de verdade</button>
+  </div>
+  <header class="topo" id="topo" hidden>
+    <button type="button" class="topo-voltar" id="topo-voltar" aria-label="Voltar" hidden></button>
+    <div class="topo-marca" id="topo-marca"></div>
+    <div class="topo-sinc" id="topo-sinc" title="Sincronização"></div>
+  </header>
+  <main id="app" class="app" aria-live="polite"></main>
+  <nav class="barra" id="barra" hidden></nav>
+  <div id="camada" class="camada" hidden></div>
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/util.js" defer></script>
+  <script src="js/icones.js" defer></script>
+  <script src="js/db.js" defer></script>
+  <script src="js/regras.js" defer></script>
+  <script src="js/pdf.js" defer></script>
+  <script src="js/sinc.js" defer></script>
+  <script src="js/demo.js" defer></script>
+  <script src="js/telas-base.js" defer></script>
+  <script src="js/telas-docs.js" defer></script>
+  <script src="js/telas-cadastros.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
